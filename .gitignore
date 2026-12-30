@@ -1,0 +1,22 @@
+# Dataset tải về (không commit theo kế hoạch nhóm)
+data/
+
+# Model / kết quả sinh ra khi train
+models/*.pt
+results/*
+!results/.gitkeep
+figures/*
+!figures/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
