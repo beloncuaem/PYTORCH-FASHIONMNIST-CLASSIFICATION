@@ -1,0 +1,17 @@
+# CODEOWNERS — Phase 0 (M06)
+# TODO(M06): thay @beloncuaem bằng GitHub username thật của chủ module
+#            ngay khi có danh sách 6 thành viên, rồi bật branch protection.
+#   TV1 (S1 Data)       -> TODO username
+#   TV2 (S2 Model)      -> TODO username
+#   Thái Trí (S3 Train) -> TODO username
+#   TV4 (S4 Eval)       -> TODO username
+#   TV5 (S5 Tuning)     -> TODO username
+
+*                       @beloncuaem
+src/data/dataset.py     @beloncuaem  # TODO: TV1
+src/model/network.py    @beloncuaem  # TODO: TV2
+src/training/trainer.py @beloncuaem  # TODO: Thái Trí
+src/evaluation/metrics.py @beloncuaem  # TODO: TV4
+src/experiments/        @beloncuaem  # TODO: TV5
+run_pipeline.py         @beloncuaem  # TODO: Bùi Ngô Anh Quang (M06 lead)
+tests/                  @beloncuaem  # TODO: Bùi Ngô Anh Quang (M06 lead)
