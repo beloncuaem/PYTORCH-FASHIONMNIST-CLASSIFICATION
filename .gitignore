@@ -1,5 +1,6 @@
-# Dataset tải về (không commit theo kế hoạch nhóm)
-data/
+# Dataset tải về (không commit theo kế hoạch nhóm) — chỉ thư mục ở root,
+# KHÔNG dùng "data/" trơn: pattern đó chặn luôn src/data/ (đã dính ở Phase 0).
+/data/
 
 # Model / kết quả sinh ra khi train
 models/*.pt
@@ -7,6 +8,7 @@ results/*
 !results/.gitkeep
 figures/*
 !figures/.gitkeep
+!figures/sample_grid.png
 
 # Python
 __pycache__/

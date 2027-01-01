@@ -13,7 +13,7 @@ Test → Refactor → Commit → Document. AI chỉ hỗ trợ, thành viên gi�
 
 | Thành viên | Module | Phần dùng AI | Phần tự làm/kiểm chứng | PR |
 |---|---|---|---|---|
-| TV1 | M01 (Data) | _đang điền_ | _đang điền_ | _link PR_ |
+| Quý Phan | M01 (Data) | _đang điền_ | Log notebook thật: train 60.000/test 10.000, batch `(64,1,28,28)`, pixel [-1, 1]; `figures/sample_grid.png` | _đang điền_ |
 | TV2 | M02 (Model) | _đang điền_ | _đang điền_ | _link PR_ |
 | Thái Trí | M03 (Training) | _đang điền_ | _đang điền_ | _link PR_ |
 | TV4 | M04 (Evaluation) | _đang điền_ | _đang điền_ | _link PR_ |
